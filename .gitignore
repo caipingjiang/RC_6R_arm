@@ -1,0 +1,2 @@
+# 忽略 VSCode 的数据库文件
+.vscode/*.db
